@@ -37,13 +37,13 @@ jobs:
       - name: Build Baileys
         run: pnpm --filter baileys build
 
-      - name: Upload Build Artifacts
+      - name: Deploy Standalone Package
+        run: pnpm --filter baileys deploy --prod ./release/lanabail
+
+      - name: Upload Release Package
         uses: actions/upload-artifact@v4
         with:
-          name: lanabail-build
-          path: |
-            packages/core/dist/
-            packages/libsignal/dist/
-            packages/baileys/lib/
+          name: lanabail-package
+          path: release/lanabail/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 30
