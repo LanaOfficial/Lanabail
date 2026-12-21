@@ -9,6 +9,7 @@ on:
       - 'packages/core/**'
       - 'packages/libsignal/**'
       - 'packages/proto/**'
+      - 'packages/baileys/**'
       - 'pnpm-lock.yaml'
       - 'package.json'
       - 'pnpm-workspace.yaml'
@@ -27,16 +28,22 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build Core
+      - name: Setup and Build Core
         uses: ./.github/actions/setup-workspace
         with:
           force-bridge-build: 'true'
           pnpm-version: '12.30.1'
 
-      - name: Upload Core Artifact
+      - name: Build Baileys
+        run: pnpm --filter baileys build
+
+      - name: Upload Build Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: lanabail-core-dist
-          path: packages/core/dist/
+          name: lanabail-build
+          path: |
+            packages/core/dist/
+            packages/libsignal/dist/
+            packages/baileys/lib/
           if-no-files-found: error
           retention-days: 7
