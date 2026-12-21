@@ -38,7 +38,7 @@ jobs:
         run: pnpm --filter baileys build
 
       - name: Deploy Standalone Package
-        run: pnpm --filter baileys deploy --prod ./release/lanabail
+        run: pnpm --filter baileys deploy --prod --legacy ./release/lanabail
 
       - name: Upload Release Package
         uses: actions/upload-artifact@v4
