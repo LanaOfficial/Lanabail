@@ -1,10 +1,10 @@
 {
-  "name": "@SakataOffcReal/baileys",
+  "name": "@whiskeysockets/baileys",
   "type": "module",
   "version": "2.0.0",
-  "description": "Baileys - sakata fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
+  "description": "Lanabail - WhatsApp Web API library based on Baileys",
   "keywords": [
-    "sakata",
+    "lanabail",
     "baileys",
     "whatsapp",
     "whatsapp-api",
@@ -14,13 +14,13 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "t.me/sakata_real",
+  "homepage": "https://github.com/LanaOfficial/Lanabail",
   "repository": {
     "type": "git",
-    "url": "t.me/sakata_real"
+    "url": "https://github.com/LanaOfficial/Lanabail.git"
   },
   "license": "MIT",
-  "author": "SakataOffc",
+  "author": "LanaOfficial",
   "main": "lib/index.js",
   "files": [
     "lib/**/*",
@@ -146,12 +146,17 @@
     "node": ">=20.0.0"
   },
   "bugs": {
-    "url": "https://github.com/pou-code/WaBail/issues"
+    "url": "https://github.com/LanaOfficial/Lanabail/issues"
   },
   "contributors": [
     "WhiskeySockets (original Baileys authors)"
   ],
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
+  },
+  "allowScripts": {
+    "protobufjs@6.8.8": true,
+    "protobufjs@7.6.6": true,
+    "esbuild@0.28.2": true
   }
 }

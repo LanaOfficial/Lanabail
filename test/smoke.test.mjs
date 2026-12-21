@@ -27,8 +27,8 @@ test('core public exports are present', () => {
     }
 });
 
-test('PouCode browser identity', () => {
-    assert.equal(baileys.Browsers.poucode('Chrome')[0], 'PouCode');
+test('Lanabail browser identity', () => {
+    assert.equal(baileys.Browsers.lanabail('Chrome')[0], 'Lanabail');
 });
 
 test('DisconnectReason values are stable', () => {

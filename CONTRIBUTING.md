@@ -1,40 +1,36 @@
-# Contributing to PouCode
+# Contributing to Lanabail
 
-Thanks for your interest in contributing! Sakata is a fork of
-[Baileys](https://github.com/WhiskeySockets/Baileys); contributions here follow
-similar conventions to the upstream project.
+Thanks for your interest in contributing to Lanabail.
 
-## Reporting issues
+Lanabail is a Baileys-based WhatsApp Web API library. Contributions and bug reports are welcome.
+
+## Reporting Issues
 
 - Search existing issues before opening a new one.
-- Include: Node.js version, `@SakataOffcReal/baileys` version, a minimal reproduction,
-  and the relevant log output (with sensitive data like phone numbers redacted).
+- Include your Node.js version.
+- Include the Lanabail package version.
+- Provide a minimal reproduction and relevant logs.
+- Redact phone numbers and authentication credentials.
 
-## Submitting changes
+## Submitting Changes
 
-1. Fork the repository and create a branch from `main`.
-2. Keep changes focused — one fix or feature per pull request.
-3. Follow the existing code style (ESLint config is included: `npm run lint`).
-4. Add or update tests where relevant (`npm test`).
-5. Write a clear commit message describing what changed and why.
-6. Open a pull request describing the change and linking any related issue.
+1. Fork the repository and create a branch from main.
+2. Keep changes focused.
+3. Follow the existing code style.
+4. Add or update tests where relevant.
+5. Write clear commit messages.
+6. Open a pull request describing your changes.
 
-## Development setup
+## Development Setup
 
-```bash
-git clone https://github.com/SakataOffcReal/baileys.git
-cd baileys
-npm install
-npm run build:tsc
-npm test
-```
+    git clone https://github.com/LanaOfficial/Lanabail.git
+    cd Lanabail
+    npm install
 
-## Code of conduct
+## Code of Conduct
 
-Be respectful and constructive. Disagreements about implementation are fine;
-personal attacks are not. Issues or PRs that violate this will be closed.
+Be respectful and constructive. Personal attacks and abusive behavior are not acceptable.
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the
-project's [MIT License](LICENSE).
+By contributing, you agree that your contributions will be licensed under the project's applicable license.
