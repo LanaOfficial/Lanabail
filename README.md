@@ -25,7 +25,7 @@ Install directly from GitHub:
 
 Based on the Baileys ecosystem.
 
-Thanks to WhiskeySockets Baileys and Sakata Baileys for their upstream work and contributions.
+Thanks to Adhiraj Singh, WhiskeySockets, and the Baileys contributors for their original work and contributions.
 
 ## Repository
 
